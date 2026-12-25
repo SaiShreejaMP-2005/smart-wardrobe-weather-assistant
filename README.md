@@ -70,3 +70,8 @@ The system uses RFID technology to identify clothing items, a DHT11 sensor to mo
 ## Project Status
 
 Arduino source code is a recreated implementation based on the original project documentation. Hardware testing of this recreated version is pending.
+## Project Output
+
+### OLED Display Output
+
+![Smart Wardrobe OLED Output](Images/oled-output.webp.jpg)
